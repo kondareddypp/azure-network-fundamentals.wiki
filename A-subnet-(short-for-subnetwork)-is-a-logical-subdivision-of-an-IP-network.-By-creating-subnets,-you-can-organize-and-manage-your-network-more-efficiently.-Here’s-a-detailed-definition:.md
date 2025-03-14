@@ -1,3 +1,5 @@
+
+![image](https://github.com/user-attachments/assets/8763aa9f-8373-479c-8670-7e627292b65a)
 # Example
 ### Let’s say we have a network 192.168.0.0/24, and we want to divide it into two subnets:
 
