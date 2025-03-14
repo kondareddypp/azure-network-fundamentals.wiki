@@ -1,4 +1,4 @@
-Region
+# # Region
 # Definition: 
 A region is a set of data centers deployed within a specific geographical location.
 
@@ -8,7 +8,7 @@ Allows you to locate your services and resources closer to your users.
 # Example:
  East US, West Europe, Southeast Asia.
 
-# Availability Zone
+##  Availability Zone
 # Definition: 
  An Availability Zone is a physically separate zone within an Azure region, each with its own power, cooling, and networking.
 
@@ -18,7 +18,7 @@ Allows you to locate your services and resources closer to your users.
 # Example:
   Within the East US region, there might be multiple Availability Zones labeled as East US 1, East US 2, etc.
 
-# Availability Set (Paired Region)
+##  Availability Set (Paired Region)
 
 #Definition:
  Availability Sets are used to ensure that VMs are distributed across multiple physical servers within a data center.
