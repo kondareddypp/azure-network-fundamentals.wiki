@@ -18,6 +18,7 @@
 ### Host Range: 192.168.0.129 - 192.168.0.254
 
 ### Total Hosts: 126
+![image](https://github.com/user-attachments/assets/6e592826-84bb-4e63-af80-63f2ed6f66d4)
 
 # Benefits
 ### Improved Security: By segmenting your network, you can control access and enforce security policies more effectively.
