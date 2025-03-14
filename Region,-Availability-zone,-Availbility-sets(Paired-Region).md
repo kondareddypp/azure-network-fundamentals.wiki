@@ -2,17 +2,17 @@
 # Definition: 
 A region is a set of data centers deployed within a specific geographical location.
 
-# Purpose: 
+# # Purpose: 
 Allows you to locate your services and resources closer to your users.
 
-# Example:
+# # Example:
  East US, West Europe, Southeast Asia.
 
-##  Availability Zone
-# Definition: 
+# #  Availability Zone
+# #  Definition: 
  An Availability Zone is a physically separate zone within an Azure region, each with its own power, cooling, and networking.
 
-# Purpose: 
+# #  Purpose: 
   Ensures high availability and protection against localized failures within a region.
 
 # Example:
