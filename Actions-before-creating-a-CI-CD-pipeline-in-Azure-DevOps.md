@@ -86,5 +86,3 @@ Before you dive into creating a Continuous Integration and Continuous Delivery (
 - [Getting Started with CI/CD](https://learn.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops)
 
 ---
-
-This structured list ensures a smooth and efficient pipeline creation process. Let me know if you need additional details or examples!
